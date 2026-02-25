@@ -375,8 +375,8 @@ img {
     position: relative;
     z-index: 1;
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: var(--space-xl);
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: var(--space-md);
     align-items: center;
 }
 
